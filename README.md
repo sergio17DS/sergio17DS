@@ -1,18 +1,18 @@
-# 👋 Hola, soy [TU NOMBRE]
+# 👋 Hola, soy Sergio Naranjo Burgo
 
 Soy graduado en **Ciencia de Datos Aplicada**, con interés en posiciones de  
 **Analista de Datos / Data Scientist junior**.
 
-Me apasiona el análisis de datos y la resolución de problemas mediante datos reales, combinando análisis, visualización y modelado predictivo.
+Me interesa especialmente el análisis de datos aplicado a la toma de decisiones de negocio, combinando análisis exploratorio, visualización y modelos predictivos a partir de datos reales.
 
 ---
 
 ## 🛠️ Tecnologías
-- Python (Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn)
-- R (tidyverse, ggplot2)
-- SQL (básico)
-- Tableau
-- Power BI (básico)
+- **Python** (Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn)
+- **R** (tidyverse, ggplot2)
+- **SQL** (consultas, joins, agregaciones)
+- **Tableau**
+- **Power BI** (dashboards y visualización)
 
 ---
 
@@ -20,19 +20,18 @@ Me apasiona el análisis de datos y la resolución de problemas mediante datos r
 
 ### 📊 Análisis del comportamiento de clientes en un e-commerce
 🔹 Python · Análisis de datos · Visualización  
-➡️ *Próximamente*
+➡️ En desarrollo
 
 ### 📈 Dashboard de ventas
 🔹 Tableau · KPIs · Storytelling  
-➡️ *Próximamente*
+➡️ En desarrollo
 
 ### 🤖 Predicción de abandono de clientes (Churn)
 🔹 Machine Learning · Python  
-➡️ *Próximamente*
+➡️ En desarrollo
 
 ---
 
 ## 📬 Contacto
-- LinkedIn: [añade aquí tu link]
-- Email: [tu email]
-
+- LinkedIn: https://www.linkedin.com/in/sergio-naranjo-burgo-a75832398/
+- Email: sergionaranjoburgo17@gmail.com
