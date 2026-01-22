@@ -1,16 +1,38 @@
-## Hi there 👋
+# 👋 Hola, soy [TU NOMBRE]
 
-<!--
-**sergio17DS/sergio17DS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy graduado en **Ciencia de Datos Aplicada**, con interés en posiciones de  
+**Analista de Datos / Data Scientist junior**.
 
-Here are some ideas to get you started:
+Me apasiona el análisis de datos y la resolución de problemas mediante datos reales, combinando análisis, visualización y modelado predictivo.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Tecnologías
+- Python (Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn)
+- R (tidyverse, ggplot2)
+- SQL (básico)
+- Tableau
+- Power BI (básico)
+
+---
+
+## 📂 Proyectos destacados
+
+### 📊 Análisis del comportamiento de clientes en un e-commerce
+🔹 Python · Análisis de datos · Visualización  
+➡️ *Próximamente*
+
+### 📈 Dashboard de ventas
+🔹 Tableau · KPIs · Storytelling  
+➡️ *Próximamente*
+
+### 🤖 Predicción de abandono de clientes (Churn)
+🔹 Machine Learning · Python  
+➡️ *Próximamente*
+
+---
+
+## 📬 Contacto
+- LinkedIn: [añade aquí tu link]
+- Email: [tu email]
+
